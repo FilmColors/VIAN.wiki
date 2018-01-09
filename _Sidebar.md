@@ -5,4 +5,4 @@
 * [Skin Tone](https://github.com/ghalter/VIAN/wiki/Skin-Tone)
 * [Texture Complexity](https://github.com/ghalter/VIAN/wiki/Texture-Complexity)
 * [Similarity](https://github.com/ghalter/VIAN/wiki/Similarity)
-* Visual Momentum
+* [Visual Momentum](https://github.com/ghalter/VIAN/wiki/Visual-Momentum)
