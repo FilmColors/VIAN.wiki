@@ -1,3 +1,5 @@
+Issue: [#84](https://github.com/ghalter/VIAN/issues/84)
+
 ## Question 
 Does color contrast X apply to a given set of segments / stills of movies Y?
 
