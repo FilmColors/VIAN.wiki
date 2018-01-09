@@ -1,3 +1,6 @@
+[Issue: #87](https://github.com/ghalter/VIAN/issues/87)
+
+
 ## Question
 How do textures / texture boundaries relate to concepts identified in manual or automatic analysis?
 ## Description
