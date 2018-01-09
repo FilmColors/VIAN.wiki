@@ -1,7 +1,7 @@
 # Analyses
 * [Color Contrast](https://github.com/ghalter/VIAN/wiki/Color-Contrast)
 * [Image Segmentation](https://github.com/ghalter/VIAN/wiki/Image-Segmentation)
-* Facial / Gender Recognition
+* [Facial / Gender Recognition](https://github.com/ghalter/VIAN/wiki/Facial---Gender-Recognition)
 * Skin Tone
 * Texture Complexity
 * Similarity
