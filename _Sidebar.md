@@ -4,5 +4,5 @@
 * [Facial / Gender Recognition](https://github.com/ghalter/VIAN/wiki/Facial---Gender-Recognition)
 * [Skin Tone](https://github.com/ghalter/VIAN/wiki/Skin-Tone)
 * [Texture Complexity](https://github.com/ghalter/VIAN/wiki/Texture-Complexity)
-* Similarity
+* [Similarity](https://github.com/ghalter/VIAN/wiki/Similarity)
 * Visual Momentum
