@@ -5,7 +5,34 @@
 * Analyses
 
 ## Installation
-Here will come the Installation Guide Soon! But not yet
+1. Download and Install the latest **VLC** [from here](https://www.videolan.org/vlc/)
+2. Download and Install the latest **Anaconda for Python 3** [from here](https://www.anaconda.com/download/)
+3. In Anaconda, create a new Environment using: 
+
+    `conda create --name vian`
+
+4. Install the Dependencies:
+
+   `conda install -c anaconda pyqt`
+
+   `conda install -c conda-forge opencv`
+
+   `conda install -c anaconda requests`
+
+   `conda install -c conda-forge pyqtgraph`
+
+5. Activate the Environment:
+
+   Windows: `activate myenv`
+
+   OSX and Linux: `source activate myenv`
+
+6. Run VIAN:
+
+   `cd Path/To/Your/VIAN/main.py`
+
+   `python main.py`
+
 
 ## Analyses
 Each analysis has it's own page on the wiki to monitor the current theory behind and a connected Issue for open discussion. Refere to the side-panel for the individual wiki pages.
