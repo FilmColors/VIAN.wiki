@@ -4,8 +4,8 @@
 Separating human characters (foreground) from the environment (background) and recognize different elements of the characters (body parts, clothes, etc.) and scene (animals, vehicles, buildings, etc.).
 
 ## Description: 
-Initial approach: an adaption of Noyans' tools.
-Advanced approach: segmantic segmentation with CNNs.
+- Initial approach: an adaption of Noyans' tools.
+- Advanced approach: segmantic segmentation with CNNs.
 
 ## Literature:
 - Alberto Garcia-Garcia et al. _A Review on Deep Learning Techniques Applied to Semantic Segmentation_ [April 2017]. (https://arxiv.org/abs/1704.06857)
