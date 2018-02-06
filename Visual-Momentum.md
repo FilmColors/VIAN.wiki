@@ -14,3 +14,4 @@ Camera Movement
 * Hochberg, Julian; Brooks, Virginia (1978): Film Cutting and Visual Momentum. In: Mary A. Peterson, Barbara Gillam and H.A. Sedgwick (eds.): _In the Mind’s Eye. Julian Hochberg on the Perception of Pictures, Films, and the World_, Oxford: Oxford University Press, pp. 206–228.
 * Baker, Simon; Scharstein, Daniel; Lewis, J. P.; Roth, Stefan; Black, Michael J.; Szeliski, Richard (2011): A Database and Evaluation Methodology for Optical Flow. In: International Journal of Computer Vision, 92,1, Mar., pp. 1–31.
 * Casey, Michael; Williams, Mark: Action. Audiovisual Cinematic Toolbox for Interactive Object-Based Media Navigation. In: Action. Tools for Cinematic Information Retrieval. (= http://aum.dartmouth.edu/~action/, retrieved 11/11/2016).
+* Piecemaker | MOTION BANK. (= http://motionbank.org/de/content/ausbildung-piecemaker, retrieved 01/23/2018).
