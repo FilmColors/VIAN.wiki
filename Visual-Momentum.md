@@ -16,3 +16,4 @@ Camera Movement
 * Casey, Michael; Williams, Mark: Action. Audiovisual Cinematic Toolbox for Interactive Object-Based Media Navigation. In: Action. Tools for Cinematic Information Retrieval. (= http://aum.dartmouth.edu/~action/, retrieved 11/11/2016).
 * Piecemaker | MOTION BANK. (= http://motionbank.org/de/content/ausbildung-piecemaker, retrieved 01/23/2018).
 * Cutting, James E. (2014): How Light and Motion Bathe the Silver Screen. In: Psychology of Aesthetics, Creativity, and the Arts, 8,3, pp. 340–353. http://psycnet.apa.org/record/2014-11064-001?doi=1 (PDF available)
+* Cutting, James E. (2016): Perception, Attention, and the Structure of Hollywood Film. (= http://people.psych.cornell.edu/~jec7/curresearch.htm, retrieved 01/10/2018).
