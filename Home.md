@@ -5,6 +5,29 @@
 * Analyses
 
 ## Installation
+
+### The Fast Way
+1. Download and Install the latest **VLC** [from here](https://www.videolan.org/vlc/)
+2. Download and Install the latest **Anaconda for Python 3** [from here](https://www.anaconda.com/download/)
+4. In a Terminal 
+
+    `cd /somewhere/VIAN/`
+
+5. Create the Environment:
+
+   Windows: `conda env create -f install/env/env_win64.yml`
+   
+   OSX: `conda env create -f install/env/env_osx.yml`
+
+6. Run VIAN:
+
+   `cd /somewhere/VIAN/`
+
+   `python main.py`
+
+
+### A Logophiles Way
+
 1. Download and Install the latest **VLC** [from here](https://www.videolan.org/vlc/)
 2. Download and Install the latest **Anaconda for Python 3** [from here](https://www.anaconda.com/download/)
 3. In Anaconda, create a new Environment using: 
