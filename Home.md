@@ -21,6 +21,10 @@
 
    `conda install -c conda-forge pyqtgraph`
 
+   `conda install -c anaconda networkx`
+
+   `conda install -c anaconda scikit-learn`
+
 5. Activate the Environment:
 
    Windows: `activate myenv`
