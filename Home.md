@@ -9,9 +9,15 @@
 2. Download and Install the latest **Anaconda for Python 3** [from here](https://www.anaconda.com/download/)
 3. In Anaconda, create a new Environment using: 
 
-    `conda create --name vian`
+    `conda create --name vian_env`
 
-4. Install the Dependencies:
+4. Activate the Environment:
+
+   Windows: `activate vian_env`
+
+   OSX and Linux: `source activate vian_env`
+
+5. Install the Dependencies:
 
    `conda install -c anaconda pyqt`
 
@@ -24,12 +30,6 @@
    `conda install -c anaconda networkx`
 
    `conda install -c anaconda scikit-learn`
-
-5. Activate the Environment:
-
-   Windows: `activate myenv`
-
-   OSX and Linux: `source activate myenv`
 
 6. Run VIAN:
 
