@@ -31,6 +31,7 @@
 
    `conda install -c anaconda scikit-learn`
 
+   `pip install dataset`
 6. Run VIAN:
 
    `cd Path/To/Your/VIAN/main.py`
