@@ -7,5 +7,6 @@
 * [Texture Complexity](https://github.com/ghalter/VIAN/wiki/Texture-Complexity)
 * [Similarity](https://github.com/ghalter/VIAN/wiki/Similarity)
 * [Visual Momentum](https://github.com/ghalter/VIAN/wiki/Visual-Momentum)
-##File Exchange
+
+## File Exchange
 * Common Annotation Exchange Format
