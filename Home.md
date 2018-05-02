@@ -26,7 +26,7 @@
    `python main.py`
 
 
-### A Logophiles Way
+### A Logophile's Way
 
 1. Download and Install the latest **VLC** [from here](https://www.videolan.org/vlc/)
 2. Download and Install the latest **Anaconda for Python 3** [from here](https://www.anaconda.com/download/)
