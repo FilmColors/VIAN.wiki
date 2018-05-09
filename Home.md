@@ -54,6 +54,8 @@
 
    `conda install -c anaconda scikit-learn`
 
+   `conda install -c conda-forge pyftpdlib `
+
    `pip install dataset`
 6. Run VIAN:
 
