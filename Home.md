@@ -57,6 +57,9 @@
    `conda install -c conda-forge pyftpdlib `
 
    `pip install dataset`
+   
+   `pip install fastcluster`
+
 6. Run VIAN:
 
    `cd Path/To/Your/VIAN/main.py`
