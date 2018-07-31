@@ -5,6 +5,8 @@ Identify camera and character movement
 ## Description
 Motion tracking / pixel flow: character motion / camera motion / object motion / character-centered or independent 
 Camera Movement
+
+Essentially Pixel Flow + Visual Complexity, 
 ## Literature
 * Nuke The Foundry. (= https://www.thefoundry.co.uk/solutions/vault/, retrieved 11/10/2016).
 * PFTrack | 3D Tracking Reinvented. In: The Pixel Farm Ltd, (= http://www.thepixelfarm.co.uk/pftrack/, retrieved 11/10/2016).
