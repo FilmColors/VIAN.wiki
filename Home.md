@@ -42,23 +42,12 @@
 
 5. Install the Dependencies:
 
-   `conda install -c anaconda pyqt`
+conda create -n vian_dev python=3.6
+source activate vian_dev
+conda install -c anaconda pyqt=5.6.0 requests networkx scikit-learn
+conda install -c conda-forge opencv
+pip install dataset fastcluster
 
-   `conda install -c conda-forge opencv`
-
-   `conda install -c anaconda requests`
-
-   `conda install -c conda-forge pyqtgraph`
-
-   `conda install -c anaconda networkx`
-
-   `conda install -c anaconda scikit-learn`
-
-   `conda install -c conda-forge pyftpdlib `
-
-   `pip install dataset`
-   
-   `pip install fastcluster`
 
 6. Run VIAN:
 
